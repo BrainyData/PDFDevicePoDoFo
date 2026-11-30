@@ -1,0 +1,41 @@
+{
+	"ident": 1042,
+	"order": 20,
+	"objtype": "kComponent",
+	"componentlib": "PDF Device",
+	"componentctrl": "PDF Form Field",
+	"properties": {
+		"componentinfo": {
+
+		},
+		"dataname": "",
+		"defaultvalue": "Reset~",
+		"desgroup": 0,
+		"designed_height": 7040,
+		"deslock": false,
+		"displayname": "Clear Form",
+		"fieldflags": "kDevPdfFFFNoExport,kDevPdfFFFPushbutton",
+		"fieldname": "btnReset",
+		"fieldtype": "kDevPdfFFTButton",
+		"fillcolor": "RGB(255,238,255)",
+		"fntencoding": "kDevPdfFFFEplatform",
+		"fntname": "kDevPdfFFSFHelveticaBold",
+		"fntsize": 12.0,
+		"height": 0.704,
+		"left": 10.531,
+		"lineno": 26,
+		"lineoffset": 0.211,
+		"nolineifempty": false,
+		"noreload": false,
+		"strokecolor": "kDarkBlue",
+		"strokeradius": 8,
+		"strokestyle": "kDevPdfFFBSolid",
+		"strokewidth": 2,
+		"submitname": "",
+		"totalsifnoline": false,
+		"txtcolor": "kDarkGreen",
+		"userinfo": "",
+		"visible": true,
+		"width": 3.571
+	}
+}

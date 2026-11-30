@@ -1,0 +1,36 @@
+{
+	"ident": 1132,
+	"order": 16422,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFrightBottom",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlLabel",
+		"font": 6,
+		"fontsize": 13,
+		"fontstyle": "kPlain",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 719,
+		"left": 11,
+		"linestyle": 1,
+		"objlink": 65537,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000180000020#PDF Device\u001B\u00018000001E#.\u001B\u000180000020#\u001B\u00018000002A#$filemerge\u001B\u00018000001E#( \r\u001B\u00018000002A#    \u001B\u000180000029#cInputFile1, \r    cInputFile2, \r    cOutputFile\r\u001B\u00018000001E#)\u001B\u000180000029# \u001B\u000180000024#Returns \u001B\u000180000026#err\u001B\u000180000024#\r\u001B\u00018000001E#\rMerges two PDF files appending cInputFile2 to cInputFile1. If cOutputFile is empty, merged output is written to cInputFile1.\r\rReturns 1 if succesful, 0 or a negative error code on failure. Use\r\r\u001B\u000180000020#PDF Device\u001B\u00018000001E#.\u001B\u00018000002A#$filegetlasterror\u001B\u00018000001E#(\r     \u001B\u000180000029#cOutErrorText\u001B\u00018000001E#\r) \u001B\u000180000024#Returns\u001B\u00018000001E# \u001B\u000180000026#err\u001B\u00018000001E#\r\rto get additional error information.\r\r\u001B\u000180000029#cInputFile2\u001B\u00018000001E# can specify a single file \u001B\u000180000026#'theFile'\u001B\u00018000001E# or list of files as in \u001B\u000180000026#'\"FileA\",\"FileB\",\"FileC\"'\u001B\u00018000001E#\r"
+		},
+		"textcolor": "kColorWindowText",
+		"top": 13,
+		"userinfo": "",
+		"vertcentertext": false,
+		"visible": true,
+		"width": 485
+	}
+}

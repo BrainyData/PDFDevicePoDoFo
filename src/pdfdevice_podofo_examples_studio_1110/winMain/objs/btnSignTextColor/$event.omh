@@ -1,0 +1,5 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do ref_paletteSignTextColor.$left.$assign($cfield.$left)
+	Do ref_paletteSignTextColor.$top.$assign($cfield.$top-$cfield.$container().$objs.paletteSignTextColor.$height)
+	Do ref_paletteSignTextColor.$visible.$assign(kTrue)
+	Do $ctarget.$assign(ref_paletteSignTextColor)

@@ -1,0 +1,41 @@
+{
+	"ident": 1020,
+	"order": 11,
+	"objtype": "kComponent",
+	"componentlib": "PDF Device",
+	"componentctrl": "PDF Form Field",
+	"properties": {
+		"componentinfo": {
+
+		},
+		"dataname": "",
+		"defaultvalue": "catTech~Technical,catMark~Marketing,catAcc~Accounting",
+		"desgroup": 0,
+		"designed_height": 18690,
+		"deslock": false,
+		"displayname": "Categories",
+		"fieldflags": "kDevPdfFFFRequired,kDevPdfFFFSort",
+		"fieldname": "choiceCategories",
+		"fieldtype": "kDevPdfFFTChoice",
+		"fillcolor": "RGB(221,255,221)",
+		"fntencoding": "kDevPdfFFFEplatform",
+		"fntname": "kDevPdfFFSFHelvetica",
+		"fntsize": 10.0,
+		"height": 1.869,
+		"left": 6.058,
+		"lineno": 8,
+		"lineoffset": 0.351,
+		"nolineifempty": false,
+		"noreload": false,
+		"strokecolor": "kDarkGreen",
+		"strokeradius": 5,
+		"strokestyle": "kDevPdfFFBSolid",
+		"strokewidth": 2,
+		"submitname": "choiceCategories",
+		"totalsifnoline": false,
+		"txtcolor": "kBlack",
+		"userinfo": "",
+		"visible": true,
+		"width": 5.08
+	}
+}

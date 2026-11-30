@@ -1,0 +1,6 @@
+On evAfter
+	Do $cfield.$visible.$assign(kFalse)
+On evClick
+	Do $cfield.$colorind(-1,0) Returns color
+	Do ref_btnSignTextColor.$forecolor.$assign(color)
+	Do $cfield.$visible.$assign(kFalse)

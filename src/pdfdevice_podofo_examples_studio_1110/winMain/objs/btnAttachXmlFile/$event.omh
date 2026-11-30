@@ -1,0 +1,5 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.tvFileOps.$getDocumentFile(ivAttachAssetFile,"Select source Invoice/Order XML data file",ref_entryAttachXmlFile,pick(ivAttachGeneric,"*.xml","*.*")) Returns #F
+	If flag true
+		Do ref_entryAttachXmlFile.$setdefaultsfromname()
+	End If

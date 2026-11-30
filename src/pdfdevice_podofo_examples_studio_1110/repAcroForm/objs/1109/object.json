@@ -1,0 +1,27 @@
+{
+	"ident": 1109,
+	"order": 3,
+	"objtype": "kRect",
+	"properties": {
+		"backcolor": "RGB(255,255,170)",
+		"backpattern": 1,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": true,
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 3.739,
+		"left": 12.997,
+		"lineno": 7,
+		"lineoffset": 0.386,
+		"linestyle": 1,
+		"printontop": false,
+		"userinfo": "",
+		"vertextend": false,
+		"width": 5.898
+	}
+}

@@ -1,0 +1,35 @@
+{
+	"ident": 1090,
+	"order": 59,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 2.291,
+		"left": 4.437,
+		"lineno": 91,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000200000001#Field types used with $fieldtype\u001B\u000200000000#\rForm button field (Pushbutton, Checkbox or Radio button, see kDevPdfFFF flags)\rForm text field (single/multiline/password, etc, see kDevPdfFFF flags)\rForm choice list (listbox or combo, see kDevPdfFFF flags)\rForm signature field"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 13.833
+	}
+}

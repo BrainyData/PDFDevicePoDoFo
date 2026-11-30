@@ -1,0 +1,35 @@
+{
+	"ident": 1091,
+	"order": 58,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 2.291,
+		"left": 0.478,
+		"lineno": 91,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000200000001#kDevPdfFFT...\r...Button\u001B\u000200000000#\r\u001B\u000200000001#...Text\r...Choice\r...Signature"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 3.995
+	}
+}

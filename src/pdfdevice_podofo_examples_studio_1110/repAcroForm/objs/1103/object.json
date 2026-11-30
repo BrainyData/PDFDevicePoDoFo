@@ -1,0 +1,31 @@
+{
+	"ident": 1103,
+	"order": 69,
+	"objtype": "kLabel",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 3,
+		"fontextra": 0,
+		"fontsize": 18,
+		"fontstyle": "kPlain",
+		"height": -1,
+		"left": 0.488,
+		"lineno": 157,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": "Known Issues",
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"visible": true,
+		"width": 8.362
+	}
+}

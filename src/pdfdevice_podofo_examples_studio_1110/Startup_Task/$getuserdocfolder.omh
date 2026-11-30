@@ -1,0 +1,10 @@
+# we assume that the user's directory/folder is on this libraries $pathname
+# if not we use the library's path instead
+Calculate curPath as $clib.$pathname
+If pos(strUsers,curPath)
+	While pos(strUsers,FileOps.$parentdir(curPath))
+		Calculate curPath as FileOps.$parentdir(curPath)
+	End While
+	Calculate curPath as con(curPath,strDocuments)
+End If
+Quit method curPath

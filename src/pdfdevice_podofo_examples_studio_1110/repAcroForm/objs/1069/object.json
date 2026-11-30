@@ -1,0 +1,35 @@
+{
+	"ident": 1069,
+	"order": 38,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 1.41,
+		"left": 4.552,
+		"lineno": 60,
+		"lineoffset": 0.104,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "The internal name of form field which can be used by javascript to identify and manipulate form fields during actions. This maps to the 'T' entry in the field dictionary in PDF. See the adobe PDF reference for more details.\r"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 13.731
+	}
+}

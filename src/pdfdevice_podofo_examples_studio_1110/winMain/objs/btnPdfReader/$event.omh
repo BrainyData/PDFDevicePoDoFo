@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$getApplication(ivPdfReader,"Select the PDF reader for viewing and filling in the form",ref_entryPdfReader) Returns #F

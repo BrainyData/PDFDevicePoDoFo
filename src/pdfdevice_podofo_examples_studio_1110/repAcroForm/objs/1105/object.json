@@ -1,0 +1,35 @@
+{
+	"ident": 1105,
+	"order": 70,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 8.43,
+		"left": 0.478,
+		"lineno": 159,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "Below is a list of known issues. Some of these we will attempt to resolve prior to the next beta or final release.\r\r• Radio buttons are currently not supported. Instead use the choice list fields (i.e. combo or list box). We will re-consider the support of radio buttons for a future intermediate feature release, should it become important. \r\r• Error reporting for the new $file... functions is working in general, but on occasion can be incoherent due to some errors being stacked.We are investigating solutions to this problem.\r\r• Printing form objects to any destination other than PDF Device will not show anything at all. This is a technical limitation related to Omnis report comment objects that we must use to insert the special information required to produce PDF form fields in the final output, while at the same time avoiding the insertion of unwanted visual representations that would be required for other destinations.\r"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 17.805
+	}
+}

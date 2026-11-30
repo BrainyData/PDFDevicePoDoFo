@@ -1,0 +1,35 @@
+{
+	"ident": 1057,
+	"order": 27,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 2.291,
+		"left": 6.058,
+		"lineno": 40,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "When the value begins with the phrase \"URL~\" the subsequent data specifies an URL for submitting the form data using a standard html POST message. \r\rExample:\rURL~https://demos.brainydata.com/test.php\r"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 12.225
+	}
+}

@@ -1,0 +1,15 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.$assert(ivPrintOutputFile,"The output file name cannot be empty",ref_entryPrintOutputFile)
+	
+	Do $cdevice.$assign(kDevPdf)
+	Do $cdevice.$setparam(kDevPdfFileName,ivPrintOutputFile)
+	
+	Do $reports.repAcroForm.$open() ## print PDF file
+	If flag true
+		OK message Success (Icon) {PDF file has been printed}
+		If len(ivPdfReader)
+			Launch program [ivPdfReader],[ivPrintOutputFile] (Do not quit Omnis)
+		End If
+	Else
+		OK message Error (Icon) {The PDF file failed to print}
+	End If

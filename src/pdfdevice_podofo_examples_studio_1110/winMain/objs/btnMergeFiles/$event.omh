@@ -1,0 +1,38 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.$assert(ivMergeFile1,"The master file name cannot be empty",ref_entryMergeFile1)
+	Do $ctask.$assert(ivMergeFile2,"The append file name cannot be empty",ref_entryMergeFile2)
+	Do $ctask.$assertdif(ivMergeFile1,ivMergeFile2,"The append file name must be different to the master file name",ref_entryMergeFile2)
+	#Do $ctask.$assert(ivMergeOutputFile,"The output file name cannot be empty",ref_entryMergeOutputFile)
+	Do $ctask.$assertdif(ivMergeFile1,ivMergeOutputFile,"The output file name must be different to the master file name",ref_entryMergeOutputFile)
+	Do $ctask.$assertdif(ivMergeFile2,ivMergeOutputFile,"The output file name must be different to the append file name",ref_entryMergeOutputFile)
+	
+	If ivRunBinaryExample
+		# load file contents into binary fields
+		Do file.$openfile(ivMergeFile1,kTrue)
+		Do file.$readfile(bin1)
+		Do file.$closefile()
+		
+		Do file.$openfile(ivMergeFile2,kTrue)
+		Do file.$readfile(bin2)
+		Do file.$closefile()
+		
+		Do PDF Device.$binmerge(nam(bin1),nam(bin2),nam(binOut)) Returns err
+		Do $ctask.$asserterr(err)
+		
+		Do FileOps.$deletefile(ivMergeOutputFile) ## just in case
+		Do file.$createfile(ivMergeOutputFile)
+		Do file.$writefile(binOut)
+		Do file.$closefile()
+	Else
+		Do PDF Device.$filemerge(ivMergeFile1,ivMergeFile2,ivMergeOutputFile) Returns err
+		Do $ctask.$asserterr(err)
+	End If
+	
+	OK message Success (Icon) {PDF files have been merged}
+	If len(ivPdfReader)
+		If len(ivMergeOutputFile)
+			Launch program [ivPdfReader],[ivMergeOutputFile] (Do not quit Omnis)
+		Else
+			Launch program [ivPdfReader],[ivMergeFile1] (Do not quit Omnis)
+		End If
+	End If

@@ -1,0 +1,65 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.$assert(ivAttachSourcePdfFile,"The master file name cannot be empty",ref_entryAttachSourcePdfFile)
+	Do $ctask.$assert(ivAttachAssetFile,"The append file name cannot be empty",ref_entryAttachXmlFile)
+	Do $ctask.$assertdif(ivAttachSourcePdfFile,ivAttachAssetFile,"The attach file name must be different to the source file name",ivAttachAssetFile)
+	# Do $ctask.$assert(ivAttachOutputFile,"The output file name cannot be empty",ref_entryMergeOutputFile)
+	Do $ctask.$assertdif(ivAttachSourcePdfFile,ivAttachOutputFile,"The output file name must be different to the master file name",ref_entryAttachOutputFile)
+	Do $ctask.$assertdif(ivAttachAssetFile,ivAttachOutputFile,"The output file name must be different to the attach file name",ref_entryAttachOutputFile)
+	
+	If ivRunBinaryExample
+		# load file contents into binary fields
+		Do file.$openfile(ivAttachSourcePdfFile,kTrue)
+		Do file.$readfile(bin1)
+		Do file.$closefile()
+		
+		Do file.$openfile(ivAttachAssetFile,kTrue)
+		Do file.$readfile(bin2)
+		Do file.$closefile()
+		
+		If ivAttachGeneric ## #########################################
+			
+			Do PDF Device.$binattachasset(nam(bin1),nam(bin2),nam(binOut),ivAttachName,ivAttachDescription,ivAttachMimeType,ivAttachRelationship,ivAttachCompress) Returns err
+			
+		Else If ivAttachOrderX ## #########################################
+			
+			Do PDF Device.$binattachorderdata(nam(bin1),nam(bin2),nam(binOut),ivAttachDataProfile,ivAttachName,ivAttachDescription,ivAttachOrderType) Returns err
+			
+		Else ## #########################################
+			
+			Do PDF Device.$binattachinvoicedata(nam(bin1),nam(bin2),nam(binOut),ivAttachDataProfile,ivAttachName,ivAttachDescription) Returns err
+			
+		End If ## #########################################
+		
+		Do $ctask.$asserterr(err)
+		
+		Do FileOps.$deletefile(ivAttachOutputFile) ## just in case
+		Do file.$createfile(ivAttachOutputFile)
+		Do file.$writefile(binOut)
+		Do file.$closefile()
+	Else
+		If ivAttachGeneric ## #########################################
+			
+			Do PDF Device.$fileattachasset(ivAttachSourcePdfFile,ivAttachAssetFile,ivAttachOutputFile,ivAttachName,ivAttachDescription,ivAttachMimeType,ivAttachRelationship,ivAttachCompress) Returns err
+			
+		Else If ivAttachOrderX ## #########################################
+			
+			Do PDF Device.$fileattachinvoicedata(ivAttachSourcePdfFile,ivAttachAssetFile,ivAttachOutputFile,ivAttachDataProfile,ivAttachName,ivAttachDescription,ivAttachOrderType) Returns err
+			
+		Else ## #########################################
+			
+			Do PDF Device.$fileattachinvoicedata(ivAttachSourcePdfFile,ivAttachAssetFile,ivAttachOutputFile,ivAttachDataProfile,ivAttachName,ivAttachDescription) Returns err
+			
+		End If ## #########################################
+		
+		Do $ctask.$asserterr(err)
+	End If
+	
+	
+	OK message Success (Icon) {Data file has been attached to the PDF file and hsa been saved to '[outPath]'}
+	If len(ivPdfReader)
+		If len(ivAttachOutputFile)
+			Launch program [ivPdfReader],[ivAttachOutputFile] (Do not quit Omnis)
+		Else
+			Launch program [ivPdfReader],[ivAttachSourcePdfFile] (Do not quit Omnis)
+		End If
+	End If

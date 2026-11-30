@@ -1,0 +1,35 @@
+{
+	"ident": 1073,
+	"order": 42,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 1.092,
+		"left": 4.552,
+		"lineno": 67,
+		"lineoffset": 0.282,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "The name to be displayed in the user interface. This maps to the 'TU' entry in the field dictionary in PDF. See the adobe PDF reference for more details.\r"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 13.731
+	}
+}

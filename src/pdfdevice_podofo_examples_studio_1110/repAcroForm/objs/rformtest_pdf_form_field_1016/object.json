@@ -1,0 +1,41 @@
+{
+	"ident": 1016,
+	"order": 8,
+	"objtype": "kComponent",
+	"componentlib": "PDF Device",
+	"componentctrl": "PDF Form Field",
+	"properties": {
+		"componentinfo": {
+
+		},
+		"dataname": "",
+		"defaultvalue": "",
+		"desgroup": 0,
+		"designed_height": 6680,
+		"deslock": false,
+		"displayname": "Allow Notifications",
+		"fieldflags": "kDevPdfFFFRequired",
+		"fieldname": "chkNotifications",
+		"fieldtype": "kDevPdfFFTButton",
+		"fillcolor": "RGB(221,255,221)",
+		"fntencoding": "kDevPdfFFFEplatform",
+		"fntname": "kDevPdfFFSFHelvetica",
+		"fntsize": 12.0,
+		"height": 0.668,
+		"left": 6.058,
+		"lineno": 6,
+		"lineoffset": 0.318,
+		"nolineifempty": false,
+		"noreload": false,
+		"strokecolor": "kDarkGreen",
+		"strokeradius": 0,
+		"strokestyle": "kDevPdfFFBSolid",
+		"strokewidth": 2,
+		"submitname": "chkNotifications",
+		"totalsifnoline": false,
+		"txtcolor": "RGB(102,0,153)",
+		"userinfo": "",
+		"visible": true,
+		"width": 0.742
+	}
+}

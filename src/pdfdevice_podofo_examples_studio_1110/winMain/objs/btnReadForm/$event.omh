@@ -1,0 +1,8 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.$assert(ivPrintOutputFile,"The output file name cannot be empty",ref_entryPrintOutputFile)
+	
+	Do ivFormData.$define() ## clear list as $filereaddata will append otherwise
+	Do PDF Device.$filereaddata(ivPrintOutputFile,nam(ivFormData)) Returns err
+	Do $ctask.$asserterr(err)
+	Redraw lstFormData
+	OK message Success (Icon) {Form data has been read}

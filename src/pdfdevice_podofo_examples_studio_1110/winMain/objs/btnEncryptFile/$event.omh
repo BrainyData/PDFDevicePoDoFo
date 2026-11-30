@@ -1,0 +1,30 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.$assert(ivEncryptInputFile,"The input file name must not be empty",$cinst.$objs.tabPane.$objs.entryEncryptInputFile)
+	Do $ctask.$assert(ivEncryptOutputFile,"The output file name must not be empty",$cinst.$objs.tabPane.$objs.entryEncryptOutputFile)
+	Do $ctask.$assertdif(ivEncryptInputFile,ivEncryptOutputFile,"The output file must be different to the input file",$cinst.$objs.tabPane.$objs.entryEncryptOutputFile)
+	Do $ctask.$assert(ivOwnerPassword,"The Owner Password must not be empty",$cinst.$objs.tabPane.$objs.entryOwnerPassword)
+	
+	Calculate encryption as ivEncryptionsList.colValue
+	Calculate permissions as ivPermAssemble*kDevPdfPermAssemble+ivPermCopy*kDevPdfPermCopy+ivPermExtract*kDevPdfPermExtract+ivPermFillFields*kDevPdfPermFillFields+ivPermFillFieldsComments*kDevPdfPermFillFieldsComments+ivPermModify*kDevPdfPermModify+ivPermPrint*kDevPdfPermPrint+ivPermPrintFull*kDevPdfPermPrintFull
+	
+	If ivRunBinaryExample
+		Do file.$openfile(ivEncryptInputFile,kTrue)
+		Do file.$readfile(inputPDF)
+		Do file.$closefile()
+		
+		Do PDF Device.$binencrypt(nam(inputPDF),nam(outputPDF),ivUserPassword,ivOwnerPassword,encryption,permissions) Returns err
+		Do $ctask.$asserterr(err)
+		
+		Do FileOps.$deletefile(ivEncryptOutputFile) ## just in case
+		Do file.$createfile(ivEncryptOutputFile)
+		Do file.$writefile(outputPDF)
+		Do file.$closefile()
+	Else
+		Do PDF Device.$fileencrypt(ivEncryptInputFile,ivEncryptOutputFile,ivUserPassword,ivOwnerPassword,encryption,permissions) Returns err
+		Do $ctask.$asserterr(err)
+	End If
+	
+	OK message Success (Icon) {PDF file has been encrypted}
+	If len(ivPdfReader)
+		Launch program [ivPdfReader],[ivEncryptOutputFile] (Do not quit Omnis)
+	End If

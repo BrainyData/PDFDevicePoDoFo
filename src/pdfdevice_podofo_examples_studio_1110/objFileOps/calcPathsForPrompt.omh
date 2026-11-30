@@ -1,0 +1,7 @@
+If len(pSrcPath)
+	Do FileOps.$splitpathname(pSrcPath,v,d,n,e)
+	Calculate pOutFileName as con(n,e)
+	Calculate pStoragePath as con(v,d)
+Else
+	Calculate pOutFileName as pDefFileName
+End If

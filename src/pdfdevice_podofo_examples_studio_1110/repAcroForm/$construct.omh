@@ -1,0 +1,9 @@
+# Enter your initialization code here
+
+## $endprint return false during error conditions
+Do $cinst.$printrecord()
+Do $cinst.$endprint() Returns #F
+If flag false
+	Do PDF Device.$filegetlasterror(err_txt)
+	OK message [err_txt]
+End If

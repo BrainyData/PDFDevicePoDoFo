@@ -1,0 +1,25 @@
+Do ivAttachDataProfileList.$define(ivAttachDataProfile)
+If not(ivAttachOrderX)
+	# Factor-X Invoice defaults
+	Do ivAttachDataProfileList.$add("minimum")
+	Do ivAttachDataProfileList.$add("basicwl")
+	Do ivAttachDataProfileList.$add("basic")
+	Do ivAttachDataProfileList.$add("en16931")
+	Do ivAttachDataProfileList.$add("extended")
+	Do ivAttachDataProfileList.$add("xrechnung")
+	Do ivAttachDataProfileList.$line.$assign(4) ## the default
+	
+	Do ivAttachName.$assign("factur-x.xml")
+	Do ivAttachDescription.$assign("Factur-X/ZUGFeRD Invoice")
+	Do ref_attachOrderType.$enabled.$assign(kFalse)
+Else
+	# Order-X  Order defaults
+	Do ivAttachDataProfileList.$add("basic")
+	Do ivAttachDataProfileList.$add("comfort")
+	Do ivAttachDataProfileList.$add("extended")
+	Do ivAttachDataProfileList.$line.$assign(2) ## the default
+	
+	Do ivAttachName.$assign("order-x.xml")
+	Do ivAttachDescription.$assign("Order-X XML file")
+	Do ref_attachOrderType.$enabled.$assign(kTrue)
+End If

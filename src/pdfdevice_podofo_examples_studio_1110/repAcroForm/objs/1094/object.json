@@ -1,0 +1,35 @@
+{
+	"ident": 1094,
+	"order": 62,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 11.748,
+		"left": 0.478,
+		"lineno": 104,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000200000001#kDevPdfFFF...\r...ReadOnly\r...Required\r...NoExport\r...Multiline\r\r...Password\r\r...Pushbutton\r\r...Combo\r...ComboEdit\r\r...Sort\r...MultiSelect\r\r...FileSelect\r\r...DoNotSpellCheck\r...DoNotScroll\r\r\r...RichText\r\r...CommitOnSelChange"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 3.995
+	}
+}

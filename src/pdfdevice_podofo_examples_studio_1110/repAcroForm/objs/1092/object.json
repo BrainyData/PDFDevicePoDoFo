@@ -1,0 +1,35 @@
+{
+	"ident": 1092,
+	"order": 60,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 2.822,
+		"left": 0.478,
+		"lineno": 97,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000200000001#kDevPdfFFB...\r...Solid\r...Dash\r...Dot\r...DashDot\r...DashDotDot"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 3.995
+	}
+}

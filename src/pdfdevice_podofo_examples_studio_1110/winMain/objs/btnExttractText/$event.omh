@@ -1,0 +1,25 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do ivExtractedList.$define(Text,Page,PosX,PosY,Length)
+	Do $ctask.$assert(ivExtractTexFile,"The source file name cannot be empty",ref_entryMergeFile1)
+	
+	If ivRunBinaryExample
+		# load file contents into binary fields
+		Do file.$openfile(ivExtractTexFile,kTrue)
+		Do file.$readfile(bin)
+		Do file.$closefile()
+		
+		Do PDF Device.$binextracttext(nam(bin),pick(ivExtractTextUseList,nam(ivExtractedText),nam(ivExtractedList)),ivExtractSeperator,ivExtractPage) Returns err
+	Else
+		Do PDF Device.$fileextracttext(ivExtractTexFile,pick(ivExtractTextUseList,nam(ivExtractedText),nam(ivExtractedList)),ivExtractSeperator,ivExtractPage) Returns err
+	End If
+	Do $ctask.$asserterr(err)
+	
+	If ivExtractTextUseList
+		Hide fields extractedText
+		Show fields extractedList
+		Redraw extractedList
+	Else
+		Hide fields extractedList
+		Show fields extractedText
+		Redraw extractedText
+	End If

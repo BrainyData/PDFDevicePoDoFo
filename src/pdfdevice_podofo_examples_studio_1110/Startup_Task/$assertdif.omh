@@ -1,0 +1,7 @@
+If pValue1=pValue2
+	Calculate $ctarget as pFocusCtrl
+	If len(pMessage)
+		OK message Error (Icon,Sound bell) {[pMessage]}
+	End If
+	Quit all methods
+End If

@@ -1,0 +1,41 @@
+{
+	"ident": 1021,
+	"order": 18,
+	"objtype": "kComponent",
+	"componentlib": "PDF Device",
+	"componentctrl": "PDF Form Field",
+	"properties": {
+		"componentinfo": {
+
+		},
+		"dataname": "",
+		"defaultvalue": "Script~var f=this.getField(\"fldSignature\");var s=f.signatureInfo();if (s&&s.status!=0) f.value=1;else app.alert(\"Document must be signed before it can be submitted\");",
+		"desgroup": 0,
+		"designed_height": 23620,
+		"deslock": false,
+		"displayname": "Signature",
+		"fieldflags": "kDevPdfFFFRequired",
+		"fieldname": "fldSignature",
+		"fieldtype": "kDevPdfFFTSignature",
+		"fillcolor": "kColorDefault",
+		"fntencoding": "kDevPdfFFFEplatform",
+		"fntname": "kDevPdfFFSFHelvetica",
+		"fntsize": 12.0,
+		"height": 2.362,
+		"left": 6.058,
+		"lineno": 18,
+		"lineoffset": 0.033,
+		"nolineifempty": false,
+		"noreload": false,
+		"strokecolor": "kBlack",
+		"strokeradius": 0,
+		"strokestyle": "kDevPdfFFBDash",
+		"strokewidth": 1,
+		"submitname": "fldSignature",
+		"totalsifnoline": false,
+		"txtcolor": "kColorDefault",
+		"userinfo": "",
+		"visible": true,
+		"width": 12.144
+	}
+}

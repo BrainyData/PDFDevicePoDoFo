@@ -1,0 +1,20 @@
+[
+	{
+		"name": "$event",
+		"order": 2,
+		"pvardefs": [
+
+		],
+		"lvardefs": [
+			{
+				"name": "ref_attachOrderType",
+				"order": 1,
+				"type": "kItemref",
+				"subtype": "",
+				"sublen": 0,
+				"initval": "$cinst.$objs.tabPane.$objs.attachOrderType"
+			}
+		],
+		"empty": true
+	}
+]

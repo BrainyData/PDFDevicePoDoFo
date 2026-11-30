@@ -1,0 +1,36 @@
+
+Do FileOps.$splitpathname(path,_drive,_dir,_name,_ext)
+If ivAttachGeneric
+	Calculate ivAttachName as con(_name,_ext)
+	Calculate ivAttachDescription as ""
+	Calculate ivAttachOrderX as kFalse
+	Calculate ivAttachOrderType as ""
+	Calculate ivAttachDataProfile as ""
+Else
+	If _ext<>".xml"
+		OK message {The data file must be of type XML}
+	End If
+	
+	# get first data identifier from name
+	Do strtok(nam(_name),'-') Returns type
+	Switch type
+		Case 'invoicedata'
+			Calculate ivAttachOrderX as kFalse
+			Calculate ivAttachOrderType as ""
+			Do strtok(nam(_name),'-') Returns ivAttachDataProfile
+		Case 'orderdata'
+			Calculate ivAttachOrderX as kTrue
+			Calculate ivAttachName as "order-x.xml"
+			Calculate ivAttachDescription as "Order-X XML file"
+			Do strtok(nam(_name),'-') Returns ivAttachDataProfile
+			Do upp(strtok(nam(_name),'-')) Returns ivAttachOrderType
+		Default
+			Calculate ivAttachOrderX as kFalse
+			Calculate ivAttachOrderType as ""
+			Calculate ivAttachDataProfile as ""
+	End Switch
+	
+	Do $cinst.$objs.tabPane.$objs.chkIsOrderX.$setprofiles()
+End If
+
+Do $cwind.$redraw()

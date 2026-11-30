@@ -1,0 +1,41 @@
+{
+	"ident": 1019,
+	"order": 6,
+	"objtype": "kComponent",
+	"componentlib": "PDF Device",
+	"componentctrl": "PDF Form Field",
+	"properties": {
+		"componentinfo": {
+
+		},
+		"dataname": "",
+		"defaultvalue": "optNews~Newsletter,*optMaint~Maintenance,optSupp~Support",
+		"desgroup": 0,
+		"designed_height": 6680,
+		"deslock": false,
+		"displayname": "Subscription",
+		"fieldflags": "kDevPdfFFFRequired,kDevPdfFFFCombo,kDevPdfFFFComboEdit",
+		"fieldname": "choiceSubcription",
+		"fieldtype": "kDevPdfFFTChoice",
+		"fillcolor": "RGB(221,255,221)",
+		"fntencoding": "kDevPdfFFFEplatform",
+		"fntname": "kDevPdfFFSFHelvetica",
+		"fntsize": 10.0,
+		"height": 0.668,
+		"left": 6.066,
+		"lineno": 4,
+		"lineoffset": 0.318,
+		"nolineifempty": false,
+		"noreload": false,
+		"strokecolor": "kDarkGreen",
+		"strokeradius": 5,
+		"strokestyle": "kDevPdfFFBSolid",
+		"strokewidth": 2,
+		"submitname": "choiceSubcription",
+		"totalsifnoline": false,
+		"txtcolor": "kBlack",
+		"userinfo": "",
+		"visible": true,
+		"width": 5.08
+	}
+}

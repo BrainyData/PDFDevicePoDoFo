@@ -1,0 +1,5 @@
+If pErr<=0
+	Do PDF Device.$filegetlasterror(ferr_text) Returns ferr_code
+	OK message [pTitle] (Icon,Sound bell) {[pErr]/[ferr_code]:[ferr_text]}
+	Quit all methods
+End If

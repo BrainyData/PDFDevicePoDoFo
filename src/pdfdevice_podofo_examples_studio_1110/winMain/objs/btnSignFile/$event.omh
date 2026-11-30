@@ -1,0 +1,20 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.$assert(ivSignInputFile,"The input file name cannot be empty",ref_entrySignInputFile)
+	Do $ctask.$assert(ivSignOutputFile,"The output file name cannot be empty",ref_entrySignOutputFile)
+	Do $ctask.$assertdif(ivSignInputFile,ivSignOutputFile,"The output file name must be different to the input file name",ref_entrySignOutputFile)
+	Do $ctask.$assert(ivSignCertificateFile,"The certificate file name cannot be empty",ref_entrySignCertificateFile)
+	If pos('.pem',ivSignCertificateFile) ## we need additional private key file if certificate is a pem file
+		Do $ctask.$assert(ivSignKeyFile,"The certificate file name cannot be empty",ref_entrySignKeyFile)
+	End If
+	
+	Calculate annotPos as row(ivSignPosPage,ivSignPosLeft,ivSignPosTop,ivSignPosWidth,ivSignPosHeight)
+	Calculate annotImage as row(ivSignImgOffsetLeft,ivSignImgOffsetTop,ivSignImgWidth,ivSignImgHeight,ivSignImageFile)
+	Calculate annotText as row(ivSignTextOffsetLeft,ivSignTextOffsetTop,ivSignText)
+	Calculate annotFont as row(ivStandardFontList.C1,ivSignFontSize,ref_btnSignTextColor.$forecolor)
+	Calculate annotAtts as row(annotPos,annotFont,annotText,annotImage)
+	Do PDF Device.$filesign(ivSignInputFile,ivSignOutputFile,ivSignCertificateFile,ivSignKeyFile,ivSignPassword,ivSignReason,ivSignPrintable,ivSignUseExisting,ivSignFieldName,annotAtts) Returns err
+	Do $ctask.$asserterr(err)
+	OK message Success (Icon) {PDF file has been signed}
+	If len(ivPdfReader)
+		Launch program [ivPdfReader],[ivSignOutputFile] (Do not quit Omnis)
+	End If

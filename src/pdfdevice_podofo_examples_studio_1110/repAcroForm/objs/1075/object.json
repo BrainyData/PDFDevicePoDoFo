@@ -1,0 +1,35 @@
+{
+	"ident": 1075,
+	"order": 44,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 1.374,
+		"left": 4.552,
+		"lineno": 70,
+		"lineoffset": 0.386,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "Set of flags for field. Which flags are relevant depend on $fieldtype (one of the kDevPdfFFF... constants). This maps to the 'Ff' entry in the field dictionary in PDF. See the adobe PDF reference for more details.\r"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 13.731
+	}
+}

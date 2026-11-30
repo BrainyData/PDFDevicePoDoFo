@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $cinst.$objs.tabPane.$objs.btnAttachFile.$methods.//$event//.$modify()

@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.tvFileOps.$getDocumentFile(ivCopyFromFile,"Select PDF file for appending",ref_entryCopyFromFile) Returns #F

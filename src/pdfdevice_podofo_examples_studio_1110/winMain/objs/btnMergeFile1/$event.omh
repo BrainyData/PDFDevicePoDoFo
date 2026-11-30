@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$getDocumentFile(ivMergeFile1,"Select master PDF file",ref_entryMergeFile1) Returns #F

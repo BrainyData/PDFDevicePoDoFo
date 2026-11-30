@@ -1,0 +1,8 @@
+Do lst.$define(colDisplay,colValue)
+# Do lst.$add("40 bit RC4 encryption (PDF 1.4)",kDevPdfEncryptRC4V1)
+# Do lst.$add("40-128 bit RC4 encryption (PDF 1.4)",kDevPdfEncryptRC4V2)
+Do lst.$add("128 bit AES V2 encryption (PDF 1.5)",kDevPdfEncryptAESV2)
+Do lst.$add("256 bit AES V3 encryption (PDF 1.7)",kDevPdfEncryptAESV3)
+Do lst.$add("256 bit AES V3R6 encryption (PDF 1.7 extension 8, PDF 2.0)",kDevPdfEncryptAESV3R6)
+Do lst.$line.$assign(2)
+Quit method lst

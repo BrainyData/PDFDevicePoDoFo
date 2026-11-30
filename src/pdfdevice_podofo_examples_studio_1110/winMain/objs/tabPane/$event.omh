@@ -1,0 +1,15 @@
+On evTabSelected
+	If pTabNumber=$cfield.$tabcount
+		Calculate ref_entryPdfReaderLabel.$visible as kFalse
+		Calculate ref_entryPdfReader.$visible as kFalse
+		Calculate ref_btnPdfReader.$visible as kFalse
+		If $cfield.$objs.repFurtherInfo.$pagecount=0
+			Set report name repAcroForm
+			Send to a window field repFurtherInfo
+			Print report
+		End If
+	Else
+		Calculate ref_entryPdfReaderLabel.$visible as kTrue
+		Calculate ref_entryPdfReader.$visible as kTrue
+		Calculate ref_btnPdfReader.$visible as kTrue
+	End If

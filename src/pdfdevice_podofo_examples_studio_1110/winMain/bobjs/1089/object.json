@@ -1,0 +1,36 @@
+{
+	"ident": 1089,
+	"order": 16408,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFleftRight",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlLabelSmall",
+		"font": 6,
+		"fontsize": 11,
+		"fontstyle": "kPlain",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 19,
+		"left": 747,
+		"linestyle": 1,
+		"objlink": 262145,
+		"text": {
+			"type": 14,
+			"calc": "height of image in [pick($prefs.$usecms,'inches','centimetres')]"
+		},
+		"textcolor": "kColorWindowText",
+		"top": 336,
+		"userinfo": "",
+		"vertcentertext": true,
+		"visible": true,
+		"width": 223
+	}
+}

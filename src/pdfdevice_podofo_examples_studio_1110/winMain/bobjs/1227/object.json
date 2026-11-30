@@ -1,0 +1,33 @@
+{
+	"ident": 1227,
+	"order": 16453,
+	"objtype": "kLabel",
+	"properties": {
+		"align": "kLeftJst",
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFleftRight",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlLabelBold",
+		"font": 6,
+		"fontsize": 13,
+		"fontstyle": "kBold",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 19,
+		"left": 500,
+		"linestyle": 1,
+		"objlink": 458753,
+		"text": "  Factor-X / Order-X Specific Parameters:",
+		"textcolor": "kColorWindowText",
+		"top": 216,
+		"userinfo": "",
+		"vertcentertext": false,
+		"visible": true,
+		"width": 470
+	}
+}

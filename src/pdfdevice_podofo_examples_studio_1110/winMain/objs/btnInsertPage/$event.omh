@@ -1,0 +1,41 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.$assert(ivInsertIntoFile,"The insert into file name cannot be empty",ref_entryInsertIntoFile)
+	Do $ctask.$assert(ivCopyFromFile,"The copy from file name cannot be empty",ref_entryCopyFromFile)
+	Do $ctask.$assertdif(ivInsertIntoFile,ivCopyFromFile,"The copy from file name must be different to the insert into file name",ref_entryCopyFromFile)
+	#Do $ctask.$assert(ivMergeOutputFile,"The output file name cannot be empty",ref_entryMergeOutputFile)
+	Do $ctask.$assertdif(ivInsertIntoFile,ivInsertOutputFile,"The output file name must be different to the insert into file name",ref_entryInsertOutputFile)
+	Do $ctask.$assertdif(ivCopyFromFile,ivInsertOutputFile,"The output file name must be different to the copy from file name",ref_entryInsertOutputFile)
+	
+	If ivRunBinaryExample
+		# load file contents into binary fields
+		Do file.$openfile(ivInsertIntoFile,kTrue)
+		Do file.$readfile(bin1)
+		Do file.$closefile()
+		
+		Do file.$openfile(ivCopyFromFile,kTrue)
+		Do file.$readfile(bin2)
+		Do file.$closefile()
+		
+		Do PDF Device.$bininsertpage(nam(bin1),nam(bin2),ivCopyPageNumber,ivInsertPageNumber,nam(binOut)) Returns err
+		Do $ctask.$asserterr(err)
+		
+		If (not(len(ivInsertOutputFile)))
+			Calculate ivInsertOutputFile as ivInsertIntoFile
+		End If
+		Do FileOps.$deletefile(ivInsertOutputFile) ## just in case
+		Do file.$createfile(ivInsertOutputFile)
+		Do file.$writefile(binOut)
+		Do file.$closefile()
+	Else
+		Do PDF Device.$fileinsertpage(ivInsertIntoFile,ivCopyFromFile,ivCopyPageNumber,ivInsertPageNumber,ivInsertOutputFile) Returns err
+		Do $ctask.$asserterr(err)
+	End If
+	
+	OK message Success (Icon) {The page has been inserted}
+	If len(ivPdfReader)
+		If len(ivInsertOutputFile)
+			Launch program [ivPdfReader],[ivInsertOutputFile] (Do not quit Omnis)
+		Else
+			Launch program [ivPdfReader],[ivInsertIntoFile] (Do not quit Omnis)
+		End If
+	End If

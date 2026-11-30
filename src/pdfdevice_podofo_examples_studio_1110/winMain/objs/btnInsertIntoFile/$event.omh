@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.tvFileOps.$getDocumentFile(ivInsertIntoFile,"Select master PDF file",ref_entryInsertIntoFile) Returns #F

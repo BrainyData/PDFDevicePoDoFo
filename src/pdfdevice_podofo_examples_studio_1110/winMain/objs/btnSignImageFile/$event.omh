@@ -1,0 +1,27 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$getImageFile(ivSignImageFile,"Select signature image file",ref_entrySignImageFile) Returns #F
+	If flag false
+		Quit event handler
+	End If
+	Do objFile.$openfile(ivSignImageFile) Returns #F
+	If flag false
+		OK message (Icon,Sound bell) {Unknown error opening image file}
+		Quit event handler
+	End If
+	Do objFile.$readfile(imgData) Returns #F
+	Do objFile.$closefile()
+	If flag false
+		OK message (Icon,Sound bell) {Unknown error reading image file}
+		Quit event handler
+	End If
+	Do pictsize(imgData,imgWidthPix,imgHeightPix)
+	# convert pixels to inches or cms
+	If $prefs.$usecms
+		Calculate ivSignImgWidth as imgWidthPix*2.54/72
+		Calculate ivSignImgHeight as imgHeightPix*2.54/72
+	Else
+		Calculate ivSignImgWidth as imgWidthPix/72
+		Calculate ivSignImgHeight as imgHeightPix/72
+	End If
+	
+	Redraw entrySignImgWidth,entrySignImgHeight

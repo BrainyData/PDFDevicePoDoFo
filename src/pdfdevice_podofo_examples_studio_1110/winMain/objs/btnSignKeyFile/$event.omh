@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$getPrivateKeyFile(ivSignKeyFile,"Select private key file",ref_entrySignKeyFile) Returns #F

@@ -1,0 +1,7 @@
+Do FileOps.$splitpathname(pSrcPath,v,d,n,e)
+Calculate pStoragePath as con(v,d)
+Calculate pDestPath as pSrcPath
+If (pRedrawField)
+	Do pRedrawField.$redraw()
+	Do $ctarget.$assign(pRedrawField)
+End If

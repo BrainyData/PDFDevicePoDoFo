@@ -1,0 +1,35 @@
+{
+	"ident": 1098,
+	"order": 66,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 6.772,
+		"left": 0.478,
+		"lineno": 140,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000200000001#kDevPdfFFSF...\r...Helvetica\r...HelveticaBold\r...HelveticaOblique\r...HelveticaBoldOblique\r...TimesRoman\r...TimesBold\r...TimesItalic\r...TimesBoldItalic\r...Courier\r...CourierBold\r...CourierOblique\r...CourierBoldOblique\r...Symbol\r...ZapfDingbats"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 4.173
+	}
+}

@@ -1,0 +1,41 @@
+{
+	"ident": 1026,
+	"order": 19,
+	"objtype": "kComponent",
+	"componentlib": "PDF Device",
+	"componentctrl": "PDF Form Field",
+	"properties": {
+		"componentinfo": {
+
+		},
+		"dataname": "",
+		"defaultvalue": "enter name of Signatory here",
+		"desgroup": 0,
+		"designed_height": 4570,
+		"deslock": false,
+		"displayname": "Printed Name",
+		"fieldflags": "kDevPdfFFFRequired",
+		"fieldname": "fldPrintName",
+		"fieldtype": "kDevPdfFFTText",
+		"fillcolor": "RGB(238,238,238)",
+		"fntencoding": "kDevPdfFFFEplatform",
+		"fntname": "kDevPdfFFSFHelvetica",
+		"fntsize": 10.0,
+		"height": 0.457,
+		"left": 6.058,
+		"lineno": 24,
+		"lineoffset": 0.0,
+		"nolineifempty": false,
+		"noreload": false,
+		"strokecolor": "kColorDefault",
+		"strokeradius": 0,
+		"strokestyle": "kDevPdfFFBSolid",
+		"strokewidth": 1,
+		"submitname": "fldPrintName",
+		"totalsifnoline": false,
+		"txtcolor": "kDarkMagenta",
+		"userinfo": "",
+		"visible": true,
+		"width": 12.144
+	}
+}

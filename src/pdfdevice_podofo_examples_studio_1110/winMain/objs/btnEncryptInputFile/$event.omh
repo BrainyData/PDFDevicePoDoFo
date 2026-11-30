@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$getDocumentFile(ivEncryptInputFile,"Select PDF file to be encrypted",ref_entryEncryptInputFile) Returns #F

@@ -1,0 +1,8 @@
+Do method calcPathsForPrompt (ivLastImgFolder,path,pInOutPath,"")
+Do FileOps.$getfilename(path,pPrompt,"*.png,*.jpg,*.jpeg",ivLastImgFolder) Returns #F
+If flag true
+	Do method assignPath (ivLastImgFolder,pInOutPath,path,pRedrawField)
+	Quit method kTrue
+Else
+	Quit method kFalse
+End If

@@ -1,0 +1,35 @@
+{
+	"ident": 1049,
+	"order": 10,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": true,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 3.632,
+		"left": 13.076,
+		"lineno": 8,
+		"lineoffset": 0.033,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000200000001#Important Note:\u001B\u000200000000#\rThe provided e-mail is used to send an email with the filled in form data when you click 'Submit. We do not use the provided email for any other purpose. A copy of the server script that we use is included in this beta download."
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 5.768
+	}
+}

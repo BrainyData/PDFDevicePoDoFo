@@ -1,0 +1,7 @@
+Do refParent.$objs.attachDataProfile.$enabled.$assign(not(ivAttachGeneric))
+Do refParent.$objs.attachOrderX.$enabled.$assign(not(ivAttachGeneric))
+Do refParent.$objs.attachOrderType.$enabled.$assign(not(ivAttachGeneric))
+
+Do refParent.$objs.attachMimeType.$enabled.$assign(ivAttachGeneric)
+Do refParent.$objs.attachRelationship.$enabled.$assign(ivAttachGeneric)
+Do refParent.$objs.attachCompressAsset.$enabled.$assign(ivAttachGeneric)

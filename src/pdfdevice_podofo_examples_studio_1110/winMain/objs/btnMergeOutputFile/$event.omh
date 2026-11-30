@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$putDocumentFile(ivMergeOutputFile,"Select destination file",ref_entryMergeOutputFile) Returns #F

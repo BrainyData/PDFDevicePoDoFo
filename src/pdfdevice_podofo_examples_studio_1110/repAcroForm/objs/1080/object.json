@@ -1,0 +1,35 @@
+{
+	"ident": 1080,
+	"order": 46,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 1.374,
+		"left": 4.552,
+		"lineno": 74,
+		"lineoffset": 0.422,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "These properties can be used to specify additional adornments that are not an integral part of the control itself. Together, they specify the fields framing and fill options.\r"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 13.731
+	}
+}

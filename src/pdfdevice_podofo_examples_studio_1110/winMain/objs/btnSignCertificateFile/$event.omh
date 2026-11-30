@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$getCertificateFile(ivSignCertificateFile,"Select certificate file",ref_entrySignCertificateFile) Returns #F

@@ -1,0 +1,36 @@
+{
+	"ident": 1125,
+	"order": 16420,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFleftRight",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlLabel",
+		"font": 6,
+		"fontsize": 13,
+		"fontstyle": "kPlain",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 86,
+		"left": 500,
+		"linestyle": 1,
+		"objlink": 393217,
+		"text": {
+			"type": 14,
+			"calc": "Clicking 'Print' will print the Acroform using an Omnis report class and then open the resulting PDF file in the specified reader (if provided). \r\rIn order to test reading the form data, fill out the form and save the file in the reader, then click the 'Read Form' button."
+		},
+		"textcolor": "kColorWindowText",
+		"top": 121,
+		"userinfo": "",
+		"vertcentertext": false,
+		"visible": true,
+		"width": 470
+	}
+}

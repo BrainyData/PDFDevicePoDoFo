@@ -1,0 +1,8 @@
+Do method calcPathsForPrompt (ivLastAppFolder,path,pInOutPath,"")
+Do FileOps.$getfilename(path,pPrompt,"*.app",ivLastAppFolder,kFileOpsSelectApps) Returns #F
+If flag true
+	Do method assignPath (ivLastAppFolder,pInOutPath,path,pRedrawField)
+	Quit method kTrue
+Else
+	Quit method kFalse
+End If

@@ -1,0 +1,35 @@
+{
+	"ident": 1067,
+	"order": 36,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 0.953,
+		"left": 4.552,
+		"lineno": 57,
+		"lineoffset": 0.069,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "PDF Form Object's type (Pushbutton, Checkbox, Text, Choice).\r\u001B\u000200000001#Note: \u001B\u000200000000#The Radio type is currently not supported\r"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 13.731
+	}
+}

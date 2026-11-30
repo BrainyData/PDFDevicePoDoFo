@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$putDocumentFile(ivEncryptOutputFile,"Select destination file",ref_entryEncryptOutputFile) Returns #F

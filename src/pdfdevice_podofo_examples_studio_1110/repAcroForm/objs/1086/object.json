@@ -1,0 +1,35 @@
+{
+	"ident": 1086,
+	"order": 52,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 3.139,
+		"left": 4.552,
+		"lineno": 80,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "These properties specify the form fields text properties. \rThe $fntname property can be set to one of the standard font constants (kDevPdfFFSF...). \rThe $fntencoding can be set to one of the encoding constants (kDevPdfFFFE...).\r\u001B\u000200000001#Note: \u001B\u000200000000#the text properties of the first form field will be used as the default text setting for editable text fields.\r"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 13.731
+	}
+}

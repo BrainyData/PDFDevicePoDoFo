@@ -1,0 +1,41 @@
+{
+	"ident": 1017,
+	"order": 13,
+	"objtype": "kComponent",
+	"componentlib": "PDF Device",
+	"componentctrl": "PDF Form Field",
+	"properties": {
+		"componentinfo": {
+
+		},
+		"dataname": "",
+		"defaultvalue": "",
+		"desgroup": 0,
+		"designed_height": 5990,
+		"deslock": false,
+		"displayname": "Name",
+		"fieldflags": "kDevPdfFFFRequired,kDevPdfFFFDoNotSpellCheck,kDevPdfFFFDoNotScroll",
+		"fieldname": "fldName",
+		"fieldtype": "kDevPdfFFTText",
+		"fillcolor": "RGB(255,221,221)",
+		"fntencoding": "kDevPdfFFFEplatform",
+		"fntname": "kDevPdfFFSFHelvetica",
+		"fntsize": 12.0,
+		"height": 0.599,
+		"left": 6.058,
+		"lineno": 13,
+		"lineoffset": 0.351,
+		"nolineifempty": false,
+		"noreload": false,
+		"strokecolor": "kDarkRed",
+		"strokeradius": 5,
+		"strokestyle": "kDevPdfFFBSolid",
+		"strokewidth": 1,
+		"submitname": "fldName",
+		"totalsifnoline": false,
+		"txtcolor": "RGB(0,0,255)",
+		"userinfo": "",
+		"visible": true,
+		"width": 6.007
+	}
+}

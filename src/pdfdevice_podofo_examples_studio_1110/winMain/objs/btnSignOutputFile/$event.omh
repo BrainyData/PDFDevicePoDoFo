@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$putDocumentFile(ivSignOutputFile,"Select destination file",ref_entrySignOutputFile) Returns #F

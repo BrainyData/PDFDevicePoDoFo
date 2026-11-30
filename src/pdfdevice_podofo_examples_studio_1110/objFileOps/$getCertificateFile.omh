@@ -1,0 +1,8 @@
+Do method calcPathsForPrompt (ivLastCertFolder,path,pInOutPath,"")
+Do FileOps.$getfilename(path,pPrompt,"*.p12,*.pem",ivLastCertFolder) Returns #F
+If flag true
+	Do method assignPath (ivLastCertFolder,pInOutPath,path,pRedrawField)
+	Quit method kTrue
+Else
+	Quit method kFalse
+End If

@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do $ctask.tvFileOps.$putDocumentFile(ivInsertOutputFile,"Select destination file",ref_entryInsertOutputFile) Returns #F

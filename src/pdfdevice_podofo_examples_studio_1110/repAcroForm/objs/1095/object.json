@@ -1,0 +1,35 @@
+{
+	"ident": 1095,
+	"order": 63,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 11.748,
+		"left": 4.445,
+		"lineno": 104,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000200000001#Field flags used with $fieldflags\u001B\u000200000000#\rIf set, the user may not change the value of the field.\rIf set, the field must have a value at the time it is exported by a submit-form action.\rIf set, the field must not be exported by a submit-form action.\rIf set, the field can contain multiple lines of text; if clear, the field’s text is restricted to a single line.\rIf set, the field is intended for entering a secure password that should not be echoed visibly to the screen.\rIf set, the field is a pushbutton that does not retain a permanent value. (button fields only)\rIf set, the field is a combo box; if clear, the field is a list box. (list fields only)\rIf set, the combo box includes an editable text box as well as a drop- down list; if clear, it includes only a drop-down list. (list fields only)\rIf set, the field’s option items should be sorted alphabetically. (list fields only)\rIf set, more than one of the field’s option items may be se- lected simultaneously. (list fields only)\rIf set, the text entered in the field represents the pathname of a file whose contents are to be submitted as the value of the field. (text fields only)\rIf set, text entered in the field is not spell-checked. (text/combo fields only)\rIf set, the field does not scroll (horizontally for single-line fields, vertically for multiple-line fields) to accommodate more text than fits within its annotation rectangle. (text fields only)\rIf set, the value of this field should be represented as a rich text string, i.e. fully-formed XML. (text fields only)\rIf set, the new value is committed as soon as a selection is made with the pointing device.  (list fields only)"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 13.838
+	}
+}

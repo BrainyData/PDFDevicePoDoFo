@@ -1,0 +1,31 @@
+{
+	"ident": 1078,
+	"order": 48,
+	"objtype": "kLabel",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kBold",
+		"height": -1,
+		"left": 0.478,
+		"lineno": 76,
+		"lineoffset": 0.211,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": "$strokecolor",
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"visible": true,
+		"width": 4.001
+	}
+}

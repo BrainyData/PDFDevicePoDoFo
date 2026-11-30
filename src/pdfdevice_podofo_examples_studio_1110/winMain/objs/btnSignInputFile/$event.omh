@@ -1,0 +1,2 @@
+On evClick ## Event Parameters - pRow( Itemreference )
+	Do tvFileOps.$getDocumentFile(ivSignInputFile,"Select master PDF file",ref_entrySignInputFile) Returns #F

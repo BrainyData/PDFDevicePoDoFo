@@ -1,0 +1,3 @@
+Do FileOps.$splitpathname(pPath,v,d,n,e)
+Calculate ivLastCertFolder as con(v,d)
+Quit method pPath

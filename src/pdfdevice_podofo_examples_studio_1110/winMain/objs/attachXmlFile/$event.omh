@@ -1,0 +1,4 @@
+On evAfter
+	If #MODIFIED
+		Do $cfield.$setdefaultsfromname()
+	End If

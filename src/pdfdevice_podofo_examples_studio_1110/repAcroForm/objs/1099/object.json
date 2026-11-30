@@ -1,0 +1,35 @@
+{
+	"ident": 1099,
+	"order": 67,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"componentinfo": {
+
+		},
+		"desgroup": 0,
+		"deslock": false,
+		"fieldstyle": "",
+		"floating": false,
+		"font": 4,
+		"fontextra": 0,
+		"fontsize": 9,
+		"fontstyle": "kPlain",
+		"height": 6.772,
+		"left": 4.699,
+		"lineno": 140,
+		"lineoffset": 0.0,
+		"printontop": false,
+		"readingordergrp": 0,
+		"readingorderindex": 0,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000200000001#Standard fonts (supported by Adobe Readers) used with $fntname\u001B\u000200000000#\rHelvetica\rHelvetica-Bold\rHelvetica-Oblique\rHelvetica-BoldOblique\rTimes-Roman\rTimes-Bold\rTimes-Italic\rTimes-BoldItalic\rCourier\rCourier-Bold\rCourier-Oblique\rCourier-BoldOblique\rSymbol\rZapfDingbats"
+		},
+		"textcolor": "RGB(8,0,0)",
+		"userinfo": "",
+		"vertextend": false,
+		"visible": true,
+		"width": 13.571
+	}
+}
