@@ -16,7 +16,7 @@ https://www.brainydata.com/supportpublic/documentation.htm
 
 ## Contents
 
-### src/PDFDeviceAndJSClient
+### src/pdfdevice_podofo_examples_studio_1110
 
 This folder contains the JSON source files for the Omnis library in Github.
 
