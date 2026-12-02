@@ -16,7 +16,7 @@ https://www.brainydata.com/supportpublic/documentation.htm
 
 ## Contents
 
-### src/pdfdevice_podofo_examples_studio_1110
+### src/PDFDevicePoDoFo
 
 This folder contains the JSON source files for the Omnis library in Github.
 
@@ -24,6 +24,6 @@ To restore these files in Omnis Studio, click 'Project Libraries' in the Studio 
 
 Before importing, ensure you have installed the required external components.
 
-### lib/pdfdevice_podofo_examples
+### lib/PDFDevicePoDoFo Examples
 
 This folder contains the Studio 11.1 pre-build library and demo support files.
