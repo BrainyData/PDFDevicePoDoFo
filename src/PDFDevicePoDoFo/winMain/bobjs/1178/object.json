@@ -1,0 +1,36 @@
+{
+	"ident": 1178,
+	"order": 16436,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFrightBottom",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlLabel",
+		"font": 6,
+		"fontsize": 13,
+		"fontstyle": "kPlain",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 718,
+		"left": 11,
+		"linestyle": 1,
+		"objlink": 131073,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000180000020#PDF Device\u001B\u00018000001E#.\u001B\u000180000020#\u001B\u00018000002A#$insertpage\u001B\u00018000001E#( \r\u001B\u00018000002A#    \u001B\u000180000029#cInputFile1, \r    cInputFile2,\r    iCopyPageNumber,\r    iInsertPageNumber, \r    cOutputFile\r\u001B\u00018000001E#)\u001B\u000180000029# \u001B\u000180000024#Returns \u001B\u000180000026#err\u001B\u000180000024#\r\u001B\u00018000001E#\rInserts the specified page \u001B\u000180000125#iCopyPageNumber\u001B\u00018000001E# from \u001B\u000180000125#cInputFile2\u001B\u00018000001E# and inserts it in \u001B\u000180000125#cInputFile1\u001B\u00018000001E# at the page position specified by \u001B\u000180000125#iInsertPageNumber\u001B\u00018000001E#.\r\rReturns 1 if succesful, 0 or a negative error code on failure. Use\r\r\u001B\u000180000020#PDF Device\u001B\u00018000001E#.\u001B\u00018000002A#$filegetlasterror\u001B\u00018000001E#(\r     \u001B\u000180000029#cOutErrorText\u001B\u00018000001E#\r) \u001B\u000180000024#Returns\u001B\u00018000001E# \u001B\u000180000026#err\u001B\u00018000001E#\r\rto get additional error information.\r\u001B\u000180000029#\u001B\u00018000001E#\r"
+		},
+		"textcolor": "kColorWindowText",
+		"top": 13,
+		"userinfo": "",
+		"vertcentertext": false,
+		"visible": true,
+		"width": 485
+	}
+}

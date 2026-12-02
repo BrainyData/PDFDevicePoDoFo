@@ -1,0 +1,26 @@
+{
+	"ident": 1237,
+	"order": 16457,
+	"objtype": "kRoundrect",
+	"properties": {
+		"backcolor": "RGBA(221,255,221,255)",
+		"backpattern": 1,
+		"bordercolor": "RGBA(kColorFrame,255)",
+		"componentinfo": {
+
+		},
+		"cornerradius": 0,
+		"designactive": true,
+		"edgefloat": "kEFall",
+		"fieldstyle": "",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 43,
+		"left": 585,
+		"linestyle": 1,
+		"objlink": 458753,
+		"top": 690,
+		"userinfo": "",
+		"visible": true,
+		"width": 334
+	}
+}

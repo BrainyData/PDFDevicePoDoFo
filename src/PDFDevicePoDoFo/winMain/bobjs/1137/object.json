@@ -1,0 +1,36 @@
+{
+	"ident": 1137,
+	"order": 16426,
+	"objtype": "kText",
+	"properties": {
+		"align": "kLeftJst",
+		"backcolor": "RGBA(kColorBackFill,255)",
+		"backpattern": 15,
+		"bordercolor": "RGBA(0,0,0,255)",
+		"componentinfo": {
+
+		},
+		"designactive": true,
+		"edgefloat": "kEFrightBottom",
+		"effect": "kBorderNone",
+		"fieldstyle": "CtrlLabel",
+		"font": 6,
+		"fontsize": 13,
+		"fontstyle": "kPlain",
+		"forecolor": "RGBA(kColorForeFill,255)",
+		"height": 718,
+		"left": 11,
+		"linestyle": 1,
+		"objlink": 262145,
+		"text": {
+			"type": 14,
+			"calc": "\u001B\u000180000020#PDF Device\u001B\u00018000001E#.\u001B\u000180000020#\u001B\u00018000002A#$filesign\u001B\u00018000001E#(\r    \u001B\u00018000002A#\u001B\u000180000029#cInputFile,\r    \u001B\u00018000002A#\u001B\u000180000029#cOutputFile,\r    \u001B\u00018000002A#\u001B\u000180000029#cCertificateFile,\r    \u001B\u00018000002A#\u001B\u000180000029#cKeyFile,\r    \u001B\u00018000002A#\u001B\u000180000029#cKeyFilePassword[[,\r    \u001B\u00018000002A#\u001B\u000180000029#cSignReason,\r    \u001B\u00018000002A#\u001B\u000180000029#bSigPrintable=kFalse,\r    \u001B\u00018000002A#\u001B\u000180000029#bSigUseExisting=kTrue,\r    \u001B\u00018000002A#\u001B\u000180000029#cSigFieldName,\r    \u001B\u00018000002A#\u001B\u000180000029#wAnnotationAtts]\r\u001B\u00018000001E#)\u001B\u000180000029# \u001B\u000180000024#Returns \u001B\u000180000026#err\u001B\u000180000024#\r\u001B\u00018000001E#\rSigns cInputFile using the certificate, private key and various options, and writes the resulting PDF to cOutputFile. When cCertificateFile file is a .p12 file that includes both the certificate and private key, cKeyFile can be left empty but cKeyFilePassword must be specified as it is needed to extract the information from the p12 file.\r\rReturns 1 if succesful, 0 or a negative error code on failure. Use\r\r\u001B\u000180000020#PDF Device\u001B\u00018000001E#.\u001B\u00018000002A#$filegetlasterror\u001B\u00018000001E#(\r     \u001B\u000180000029#cOutErrorText\u001B\u00018000001E#\r) \u001B\u000180000024#Returns\u001B\u00018000001E# \u001B\u000180000026#err\u001B\u00018000001E#\r\rto get additional error information.\r\r"
+		},
+		"textcolor": "kColorWindowText",
+		"top": 13,
+		"userinfo": "",
+		"vertcentertext": false,
+		"visible": true,
+		"width": 485
+	}
+}

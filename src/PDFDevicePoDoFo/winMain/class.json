@@ -1,0 +1,791 @@
+{
+	"classtype": "kWindow",
+	"omnisversion": "11.1",
+	"omnisbuild": 111037255,
+	"internalversion": 507,
+	"designtaskname": "Startup_Task",
+	"nextident": 1238,
+	"lastgroupident": 0,
+	"cvardefs": [
+
+	],
+	"ivardefs": [
+		{
+			"name": "ivAttachAssetFile",
+			"order": 80,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivAttachCompress",
+			"order": 93,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0,
+			"initval": "kTrue"
+		},
+		{
+			"name": "ivAttachDataProfile",
+			"order": 82,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivAttachDataProfileList",
+			"order": 85,
+			"type": "kList",
+			"subtype": "",
+			"sublen": 0
+		},
+		{
+			"name": "ivAttachDescription",
+			"order": 86,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivAttachGeneric",
+			"order": 92,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivAttachMimeType",
+			"order": 90,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivAttachName",
+			"order": 83,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivAttachOrderType",
+			"order": 81,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivAttachOrderX",
+			"order": 84,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivAttachOutputFile",
+			"order": 79,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivAttachRelationship",
+			"order": 91,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivAttachSourcePdfFile",
+			"order": 78,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivCopyFromFile",
+			"order": 71,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivCopyPageNumber",
+			"order": 76,
+			"type": "kInteger",
+			"subtype": "k32bitint",
+			"sublen": 0
+		},
+		{
+			"name": "ivEncryptInputFile",
+			"order": 15,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivEncryptionsList",
+			"order": 1,
+			"type": "kList",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$buildEncryptionsList"
+		},
+		{
+			"name": "ivEncryptOutputFile",
+			"order": 16,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivExtractedList",
+			"order": 67,
+			"type": "kList",
+			"subtype": "",
+			"sublen": 0
+		},
+		{
+			"name": "ivExtractedText",
+			"order": 63,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivExtractPage",
+			"order": 66,
+			"type": "kInteger",
+			"subtype": "k32bitint",
+			"sublen": 0
+		},
+		{
+			"name": "ivExtractSeperator",
+			"order": 65,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 32,
+			"initval": "\"~~~\""
+		},
+		{
+			"name": "ivExtractTexFile",
+			"order": 62,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivExtractTextUseList",
+			"order": 68,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivFormData",
+			"order": 53,
+			"type": "kList",
+			"subtype": "",
+			"sublen": 0
+		},
+		{
+			"name": "ivInsertIntoFile",
+			"order": 70,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivInsertOutputFile",
+			"order": 72,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivInsertPageNumber",
+			"order": 77,
+			"type": "kInteger",
+			"subtype": "k32bitint",
+			"sublen": 0
+		},
+		{
+			"name": "ivLastCertFolder",
+			"order": 55,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivLastDocFolder",
+			"order": 54,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000,
+			"initval": "tvUserDocumentsFolder"
+		},
+		{
+			"name": "ivMergeFile1",
+			"order": 12,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivMergeFile2",
+			"order": 13,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivMergeOutputFile",
+			"order": 14,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivOwnerPassword",
+			"order": 11,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100
+		},
+		{
+			"name": "ivPdfReader",
+			"order": 50,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivPermAssemble",
+			"order": 2,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivPermCopy",
+			"order": 3,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivPermExtract",
+			"order": 4,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivPermFillFields",
+			"order": 5,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivPermFillFieldsComments",
+			"order": 6,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivPermModify",
+			"order": 7,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivPermPrint",
+			"order": 8,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivPermPrintFull",
+			"order": 9,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivPrintOutputFile",
+			"order": 49,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivRunBinaryExample",
+			"order": 69,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivSignCertificateFile",
+			"order": 22,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivSignFieldName",
+			"order": 61,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000,
+			"initval": "\"fldSignature\""
+		},
+		{
+			"name": "ivSignFontSize",
+			"order": 39,
+			"type": "kInteger",
+			"subtype": "k32bitint",
+			"sublen": 0,
+			"initval": "12"
+		},
+		{
+			"name": "ivSignImageFile",
+			"order": 30,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivSignImgHeight",
+			"order": 33,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0,
+			"initval": "ivSignPosHeight"
+		},
+		{
+			"name": "ivSignImgOffsetLeft",
+			"order": 32,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0
+		},
+		{
+			"name": "ivSignImgOffsetTop",
+			"order": 31,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0
+		},
+		{
+			"name": "ivSignImgWidth",
+			"order": 34,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0,
+			"initval": "ivSignPosWidth"
+		},
+		{
+			"name": "ivSignInputFile",
+			"order": 20,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivSignKeyFile",
+			"order": 23,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivSignOutputFile",
+			"order": 21,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivSignPassword",
+			"order": 24,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivSignPosHeight",
+			"order": 28,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0,
+			"initval": "pick($prefs.$usecms,1,2.54)"
+		},
+		{
+			"name": "ivSignPosLeft",
+			"order": 27,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0,
+			"initval": "pick($prefs.$usecms,1,2.54)"
+		},
+		{
+			"name": "ivSignPosPage",
+			"order": 25,
+			"type": "kInteger",
+			"subtype": "k32bitint",
+			"sublen": 0,
+			"initval": "0"
+		},
+		{
+			"name": "ivSignPosTop",
+			"order": 26,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0,
+			"initval": "pick($prefs.$usecms,10,10*2.54)"
+		},
+		{
+			"name": "ivSignPosWidth",
+			"order": 29,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0,
+			"initval": "pick($prefs.$usecms,4,4*2.54)"
+		},
+		{
+			"name": "ivSignPrintable",
+			"order": 43,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivSignReason",
+			"order": 42,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivSignText",
+			"order": 35,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100000000
+		},
+		{
+			"name": "ivSignTextOffsetLeft",
+			"order": 37,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0
+		},
+		{
+			"name": "ivSignTextOffsetTop",
+			"order": 36,
+			"type": "kNumber",
+			"subtype": "k2dp",
+			"sublen": 0
+		},
+		{
+			"name": "ivSignUseExisting",
+			"order": 44,
+			"type": "kBoolean",
+			"subtype": 0,
+			"sublen": 0
+		},
+		{
+			"name": "ivStandardFontList",
+			"order": 38,
+			"type": "kList",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$buildStandardFontList"
+		},
+		{
+			"name": "ivUserPassword",
+			"order": 10,
+			"type": "kCharacter",
+			"subtype": "kSimplechar",
+			"sublen": 100
+		},
+		{
+			"name": "ref_btnPdfReader",
+			"order": 60,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.btnPdfReader"
+		},
+		{
+			"name": "ref_btnSignTextColor",
+			"order": 41,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.btnSignTextColor"
+		},
+		{
+			"name": "ref_entryAttachOutputFile",
+			"order": 88,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.attachOutputFile"
+		},
+		{
+			"name": "ref_entryAttachSourcePdfFile",
+			"order": 89,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.attachSourcePdfFile"
+		},
+		{
+			"name": "ref_entryAttachXmlFile",
+			"order": 87,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.attachXmlFile"
+		},
+		{
+			"name": "ref_entryCopyFromFile",
+			"order": 74,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryCopyFromFile"
+		},
+		{
+			"name": "ref_entryEncryptInputFile",
+			"order": 56,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryEncryptInputFile"
+		},
+		{
+			"name": "ref_entryEncryptOutputFile",
+			"order": 57,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryEncryptOutputFile"
+		},
+		{
+			"name": "ref_entryExtractTextFile",
+			"order": 64,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryExtractTextFile"
+		},
+		{
+			"name": "ref_entryInsertIntoFile",
+			"order": 73,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryInsertIntoFile"
+		},
+		{
+			"name": "ref_entryInsertOutputFile",
+			"order": 75,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryInsertOutputFile"
+		},
+		{
+			"name": "ref_entryMergeFile1",
+			"order": 17,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryMergeFile1"
+		},
+		{
+			"name": "ref_entryMergeFile2",
+			"order": 18,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryMergeFile2"
+		},
+		{
+			"name": "ref_entryMergeOutputFile",
+			"order": 19,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryMergeOutputFile"
+		},
+		{
+			"name": "ref_entryPdfReader",
+			"order": 52,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryPdfReader"
+		},
+		{
+			"name": "ref_entryPdfReaderLabel",
+			"order": 59,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$bobjs.1114"
+		},
+		{
+			"name": "ref_entryPrintOutputFile",
+			"order": 51,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entryPrintOutputFile"
+		},
+		{
+			"name": "ref_entrySignCertificateFile",
+			"order": 47,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entrySignCertificateFile"
+		},
+		{
+			"name": "ref_entrySignImageFile",
+			"order": 58,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entrySignImageFile"
+		},
+		{
+			"name": "ref_entrySignInputFile",
+			"order": 45,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entrySignInputFile"
+		},
+		{
+			"name": "ref_entrySignKeyFile",
+			"order": 48,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entrySignKeyFile"
+		},
+		{
+			"name": "ref_entrySignOutputFile",
+			"order": 46,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.entrySignOutputFile"
+		},
+		{
+			"name": "ref_paletteSignTextColor",
+			"order": 40,
+			"type": "kItemref",
+			"subtype": "",
+			"sublen": 0,
+			"initval": "$cinst.$objs.tabPane.$objs.paletteSignTextColor"
+		}
+	],
+	"properties": {
+		"aligntogrid": false,
+		"alpha": 255,
+		"backcolor": "kColor3DFace",
+		"backgroundskin": 0,
+		"backgroundskinalign": "kPALtopLeft",
+		"backgroundtheme": "kBGThemeWindow",
+		"backpattern": 0,
+		"bringinfront": false,
+		"canremotedebugwhenlocked": false,
+		"clickbehind": true,
+		"closebox": true,
+		"collectperformancedata": false,
+		"componenticon": 0,
+		"componentinfo": {
+
+		},
+		"componenttype": "kCompStoreHidden",
+		"contextmenu": "",
+		"createdate": "2021-11-14 01:09:20",
+		"desc": "",
+		"designguides": "",
+		"dockingedge": "kBorderChisel",
+		"dropmode": "kAcceptNone",
+		"edgefloat": "kEFnone",
+		"editor": "",
+		"editordata": "",
+		"effect": "kBorderNone",
+		"enablemenuandtoolbars": true,
+		"external": true,
+		"forecolor": "kColor3DFace",
+		"growbox": true,
+		"hasmenus": false,
+		"hasstatusbar": false,
+		"height": 796,
+		"helpbutton": false,
+		"helpfile": 0,
+		"horzgrid": 8,
+		"horzscroll": false,
+		"inheritedorder": 0,
+		"issubwindow": false,
+		"issupercomponent": false,
+		"keepclicks": true,
+		"left": 765,
+		"menuedge": "kBorderChisel",
+		"menunames": "",
+		"minheight": 0,
+		"minimizebox": false,
+		"minimizeiconid": 2006,
+		"minwidth": 0,
+		"moddate": "2026-12-02 22:50:01",
+		"modelessdata": true,
+		"movebehind": true,
+		"osdropflags": "kOSDROPnone",
+		"showascheckedout": false,
+		"showcommands": false,
+		"showgrid": false,
+		"showtitle": false,
+		"sizetogrid": false,
+		"startfield": 0,
+		"statusbarpos": "kSBPosBottom",
+		"statusedge": "kBorderChisel",
+		"style": "kTitle",
+		"title": {
+			"type": 0,
+			"calc": "PDFDevice version 6 examples"
+		},
+		"toolbarnames": "",
+		"toolbaroptions": "kTBOptionNone",
+		"toolbarpos": "kDockingAreaNone",
+		"top": 161,
+		"userinfo": "",
+		"usesheets": false,
+		"vcsrevision": 0,
+		"version": "",
+		"vertgrid": 8,
+		"vertscroll": false,
+		"width": 1024,
+		"zoombox": false
+	},
+	"statusbar": {
+		"inherited": false,
+		"properties": {
+			"fieldstyle": "",
+			"font": 1,
+			"fontsize": 0,
+			"helppane": 0
+		}
+	}
+}
